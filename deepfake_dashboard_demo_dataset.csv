@@ -1,0 +1,801 @@
+Media_ID,Media_Type,Actual_Label,Predicted_Label,Confidence,Model,Detection_Date,Manipulation_Type,Dataset_Source
+DM00001,Image,Deepfake,Deepfake,0.665,ResNet50,2025-07-12,Face Reenactment,Synthetic demo
+DM00002,Video,Deepfake,Deepfake,0.948,ResNet50,2025-03-08,Voice Cloning,Synthetic demo
+DM00003,Video,Deepfake,Deepfake,0.897,EfficientNet,2025-11-21,Voice Cloning,DFDC-style demo
+DM00004,Image,Deepfake,Deepfake,0.982,EfficientNet,2025-06-12,GAN Generated,Synthetic demo
+DM00005,Video,Deepfake,Deepfake,0.901,MobileNetV3,2025-09-29,Face Swap,Synthetic demo
+DM00006,Video,Deepfake,Deepfake,0.922,EfficientNet,2025-10-18,Voice Cloning,DFDC-style demo
+DM00007,Video,Real,Real,0.934,ResNet50,2025-06-23,None,DFDC-style demo
+DM00008,Video,Deepfake,Deepfake,0.872,MobileNetV3,2025-10-31,Voice Cloning,Synthetic demo
+DM00009,Video,Deepfake,Deepfake,0.889,EfficientNet,2025-03-14,Voice Cloning,Synthetic demo
+DM00010,Image,Deepfake,Deepfake,0.832,ResNet50,2025-06-17,GAN Generated,DFDC-style demo
+DM00011,Video,Deepfake,Deepfake,0.876,Xception,2025-07-26,Voice Cloning,FaceForensics++-style demo
+DM00012,Video,Deepfake,Deepfake,0.946,ResNet50,2025-01-12,GAN Generated,DFDC-style demo
+DM00013,Video,Deepfake,Deepfake,0.874,EfficientNet,2025-01-22,Voice Cloning,FaceForensics++-style demo
+DM00014,Image,Deepfake,Deepfake,0.906,ResNet50,2025-08-31,Voice Cloning,DFDC-style demo
+DM00015,Video,Real,Real,0.909,Xception,2025-09-19,None,DFDC-style demo
+DM00016,Image,Deepfake,Deepfake,0.85,MobileNetV3,2025-03-29,Face Swap,DFDC-style demo
+DM00017,Video,Deepfake,Deepfake,0.76,ResNet50,2025-05-14,Face Reenactment,Synthetic demo
+DM00018,Audio,Deepfake,Deepfake,0.934,EfficientNet,2025-10-15,Face Reenactment,FaceForensics++-style demo
+DM00019,Audio,Real,Real,0.687,Xception,2025-02-05,None,Synthetic demo
+DM00020,Video,Deepfake,Deepfake,0.807,EfficientNet,2025-11-09,Face Reenactment,FaceForensics++-style demo
+DM00021,Video,Deepfake,Deepfake,0.878,EfficientNet,2025-08-26,Face Swap,Synthetic demo
+DM00022,Video,Deepfake,Deepfake,0.741,Xception,2025-02-22,GAN Generated,Synthetic demo
+DM00023,Video,Deepfake,Deepfake,0.838,Xception,2025-05-07,Face Reenactment,DFDC-style demo
+DM00024,Image,Deepfake,Deepfake,0.999,MobileNetV3,2025-01-31,Face Swap,FaceForensics++-style demo
+DM00025,Video,Deepfake,Deepfake,0.818,MobileNetV3,2025-04-08,Voice Cloning,Synthetic demo
+DM00026,Image,Real,Deepfake,0.624,EfficientNet,2025-04-21,None,FaceForensics++-style demo
+DM00027,Video,Real,Real,0.999,ResNet50,2025-09-03,None,Synthetic demo
+DM00028,Audio,Real,Real,0.763,MobileNetV3,2025-02-21,None,FaceForensics++-style demo
+DM00029,Image,Real,Real,0.953,EfficientNet,2025-10-30,None,FaceForensics++-style demo
+DM00030,Video,Deepfake,Deepfake,0.815,EfficientNet,2025-12-08,Voice Cloning,DFDC-style demo
+DM00031,Image,Deepfake,Real,0.628,EfficientNet,2025-10-01,Face Swap,DFDC-style demo
+DM00032,Image,Real,Real,0.971,ResNet50,2025-11-20,None,DFDC-style demo
+DM00033,Audio,Deepfake,Deepfake,0.999,EfficientNet,2025-01-25,Face Reenactment,Synthetic demo
+DM00034,Video,Real,Deepfake,0.781,ResNet50,2025-03-07,None,DFDC-style demo
+DM00035,Audio,Deepfake,Deepfake,0.894,EfficientNet,2025-07-02,Face Reenactment,DFDC-style demo
+DM00036,Image,Real,Real,0.855,Xception,2025-12-05,None,Synthetic demo
+DM00037,Image,Deepfake,Deepfake,0.727,EfficientNet,2025-10-29,Face Swap,DFDC-style demo
+DM00038,Video,Real,Real,0.96,ResNet50,2025-12-05,None,FaceForensics++-style demo
+DM00039,Video,Deepfake,Deepfake,0.884,ResNet50,2025-12-04,Voice Cloning,DFDC-style demo
+DM00040,Video,Real,Real,0.999,ResNet50,2025-03-02,None,FaceForensics++-style demo
+DM00041,Video,Deepfake,Deepfake,0.892,ResNet50,2025-08-31,Voice Cloning,DFDC-style demo
+DM00042,Video,Deepfake,Deepfake,0.754,EfficientNet,2025-12-07,Voice Cloning,Synthetic demo
+DM00043,Video,Deepfake,Deepfake,0.851,EfficientNet,2025-12-18,Face Reenactment,Synthetic demo
+DM00044,Video,Deepfake,Deepfake,0.999,ResNet50,2025-12-17,Face Swap,DFDC-style demo
+DM00045,Video,Real,Real,0.761,EfficientNet,2025-08-05,None,Synthetic demo
+DM00046,Video,Deepfake,Deepfake,0.723,Xception,2025-04-14,Face Swap,FaceForensics++-style demo
+DM00047,Video,Real,Real,0.907,Xception,2025-07-08,None,Synthetic demo
+DM00048,Video,Real,Deepfake,0.568,MobileNetV3,2025-04-27,None,FaceForensics++-style demo
+DM00049,Video,Real,Real,0.999,Xception,2025-12-13,None,FaceForensics++-style demo
+DM00050,Video,Real,Real,0.979,Xception,2025-05-17,None,DFDC-style demo
+DM00051,Video,Deepfake,Deepfake,0.749,Xception,2025-11-04,Voice Cloning,DFDC-style demo
+DM00052,Image,Deepfake,Deepfake,0.835,MobileNetV3,2025-10-12,GAN Generated,DFDC-style demo
+DM00053,Video,Deepfake,Deepfake,0.89,ResNet50,2025-05-21,Voice Cloning,DFDC-style demo
+DM00054,Video,Deepfake,Deepfake,0.946,Xception,2025-03-26,GAN Generated,Synthetic demo
+DM00055,Image,Real,Real,0.99,EfficientNet,2025-09-02,None,Synthetic demo
+DM00056,Video,Deepfake,Real,0.684,MobileNetV3,2025-03-15,Face Reenactment,Synthetic demo
+DM00057,Video,Deepfake,Deepfake,0.742,MobileNetV3,2025-08-07,GAN Generated,Synthetic demo
+DM00058,Video,Deepfake,Deepfake,0.999,MobileNetV3,2025-07-31,Face Swap,DFDC-style demo
+DM00059,Audio,Deepfake,Deepfake,0.999,ResNet50,2025-06-12,Face Swap,Synthetic demo
+DM00060,Video,Deepfake,Deepfake,0.793,MobileNetV3,2025-07-09,Voice Cloning,FaceForensics++-style demo
+DM00061,Video,Real,Real,0.89,Xception,2025-07-26,None,Synthetic demo
+DM00062,Video,Deepfake,Real,0.699,MobileNetV3,2025-08-07,Face Swap,Synthetic demo
+DM00063,Image,Real,Real,0.803,Xception,2025-03-18,None,Synthetic demo
+DM00064,Image,Real,Real,0.774,ResNet50,2025-11-24,None,FaceForensics++-style demo
+DM00065,Video,Real,Deepfake,0.534,EfficientNet,2025-09-27,None,FaceForensics++-style demo
+DM00066,Audio,Deepfake,Deepfake,0.944,Xception,2025-02-21,GAN Generated,FaceForensics++-style demo
+DM00067,Audio,Deepfake,Deepfake,0.999,Xception,2025-11-17,GAN Generated,FaceForensics++-style demo
+DM00068,Image,Real,Real,0.991,EfficientNet,2025-08-03,None,Synthetic demo
+DM00069,Video,Real,Real,0.904,MobileNetV3,2025-07-08,None,Synthetic demo
+DM00070,Audio,Deepfake,Real,0.593,ResNet50,2025-10-11,Face Swap,Synthetic demo
+DM00071,Image,Real,Real,0.936,ResNet50,2025-12-31,None,Synthetic demo
+DM00072,Video,Real,Real,0.88,MobileNetV3,2025-10-23,None,DFDC-style demo
+DM00073,Video,Deepfake,Deepfake,0.943,EfficientNet,2025-10-27,GAN Generated,FaceForensics++-style demo
+DM00074,Image,Deepfake,Deepfake,0.935,MobileNetV3,2025-12-20,Face Swap,Synthetic demo
+DM00075,Image,Deepfake,Deepfake,0.783,MobileNetV3,2025-02-11,GAN Generated,DFDC-style demo
+DM00076,Image,Deepfake,Deepfake,0.801,ResNet50,2025-10-24,GAN Generated,Synthetic demo
+DM00077,Image,Real,Deepfake,0.502,Xception,2025-04-09,None,FaceForensics++-style demo
+DM00078,Video,Deepfake,Deepfake,0.953,Xception,2025-11-19,Face Swap,FaceForensics++-style demo
+DM00079,Audio,Real,Real,0.903,Xception,2025-04-03,None,FaceForensics++-style demo
+DM00080,Audio,Deepfake,Deepfake,0.712,EfficientNet,2025-07-16,Face Swap,Synthetic demo
+DM00081,Video,Deepfake,Deepfake,0.895,EfficientNet,2025-11-30,Voice Cloning,FaceForensics++-style demo
+DM00082,Video,Real,Real,0.775,MobileNetV3,2025-02-18,None,Synthetic demo
+DM00083,Video,Deepfake,Deepfake,0.653,ResNet50,2025-05-30,Face Swap,FaceForensics++-style demo
+DM00084,Video,Real,Real,0.971,EfficientNet,2025-02-04,None,FaceForensics++-style demo
+DM00085,Image,Deepfake,Deepfake,0.922,ResNet50,2025-03-31,GAN Generated,Synthetic demo
+DM00086,Image,Deepfake,Deepfake,0.882,Xception,2025-10-23,Face Reenactment,Synthetic demo
+DM00087,Video,Deepfake,Deepfake,0.782,Xception,2025-03-31,Voice Cloning,DFDC-style demo
+DM00088,Video,Deepfake,Deepfake,0.969,EfficientNet,2025-10-27,Face Reenactment,DFDC-style demo
+DM00089,Video,Real,Real,0.677,ResNet50,2025-05-02,None,Synthetic demo
+DM00090,Image,Deepfake,Deepfake,0.788,Xception,2025-05-16,Face Reenactment,Synthetic demo
+DM00091,Audio,Real,Deepfake,0.683,Xception,2025-06-04,None,DFDC-style demo
+DM00092,Video,Deepfake,Deepfake,0.851,Xception,2025-09-04,GAN Generated,DFDC-style demo
+DM00093,Video,Deepfake,Deepfake,0.999,EfficientNet,2025-12-16,Face Swap,FaceForensics++-style demo
+DM00094,Video,Deepfake,Deepfake,0.816,MobileNetV3,2025-04-30,Voice Cloning,DFDC-style demo
+DM00095,Video,Deepfake,Deepfake,0.766,Xception,2025-03-31,Face Reenactment,Synthetic demo
+DM00096,Video,Real,Real,0.975,ResNet50,2025-03-26,None,Synthetic demo
+DM00097,Video,Real,Real,0.885,EfficientNet,2025-07-23,None,FaceForensics++-style demo
+DM00098,Video,Deepfake,Deepfake,0.931,MobileNetV3,2025-11-18,Voice Cloning,FaceForensics++-style demo
+DM00099,Image,Deepfake,Deepfake,0.851,EfficientNet,2025-06-07,Face Reenactment,Synthetic demo
+DM00100,Video,Deepfake,Deepfake,0.809,Xception,2025-07-08,Voice Cloning,DFDC-style demo
+DM00101,Image,Real,Real,0.95,MobileNetV3,2025-12-01,None,DFDC-style demo
+DM00102,Audio,Real,Real,0.879,Xception,2025-02-21,None,FaceForensics++-style demo
+DM00103,Image,Real,Real,0.715,EfficientNet,2025-04-12,None,Synthetic demo
+DM00104,Image,Deepfake,Deepfake,0.744,ResNet50,2025-11-26,GAN Generated,FaceForensics++-style demo
+DM00105,Video,Deepfake,Deepfake,0.776,MobileNetV3,2025-09-25,GAN Generated,Synthetic demo
+DM00106,Audio,Deepfake,Deepfake,0.695,ResNet50,2025-04-16,Face Swap,DFDC-style demo
+DM00107,Video,Deepfake,Deepfake,0.683,Xception,2025-12-26,Voice Cloning,DFDC-style demo
+DM00108,Video,Deepfake,Deepfake,0.914,EfficientNet,2025-07-22,Face Swap,FaceForensics++-style demo
+DM00109,Video,Real,Real,0.757,MobileNetV3,2025-12-07,None,Synthetic demo
+DM00110,Image,Deepfake,Deepfake,0.931,ResNet50,2025-05-20,Voice Cloning,DFDC-style demo
+DM00111,Image,Real,Real,0.887,Xception,2025-08-15,None,DFDC-style demo
+DM00112,Video,Real,Deepfake,0.776,ResNet50,2025-04-03,None,DFDC-style demo
+DM00113,Image,Deepfake,Deepfake,0.666,ResNet50,2025-06-13,Face Reenactment,FaceForensics++-style demo
+DM00114,Video,Real,Real,0.912,ResNet50,2025-11-20,None,FaceForensics++-style demo
+DM00115,Audio,Deepfake,Deepfake,0.846,ResNet50,2025-04-19,GAN Generated,DFDC-style demo
+DM00116,Image,Deepfake,Deepfake,0.821,ResNet50,2025-08-06,GAN Generated,DFDC-style demo
+DM00117,Video,Real,Real,0.919,EfficientNet,2025-07-22,None,DFDC-style demo
+DM00118,Video,Deepfake,Deepfake,0.691,MobileNetV3,2025-12-18,GAN Generated,Synthetic demo
+DM00119,Image,Deepfake,Deepfake,0.698,MobileNetV3,2025-11-22,Face Reenactment,Synthetic demo
+DM00120,Video,Deepfake,Deepfake,0.789,MobileNetV3,2025-11-08,GAN Generated,DFDC-style demo
+DM00121,Image,Real,Real,0.902,Xception,2025-02-26,None,DFDC-style demo
+DM00122,Video,Deepfake,Real,0.588,MobileNetV3,2025-06-23,Voice Cloning,DFDC-style demo
+DM00123,Image,Deepfake,Deepfake,0.999,MobileNetV3,2025-03-09,Face Reenactment,FaceForensics++-style demo
+DM00124,Video,Deepfake,Deepfake,0.635,ResNet50,2025-06-08,Voice Cloning,Synthetic demo
+DM00125,Video,Real,Real,0.768,Xception,2025-04-07,None,FaceForensics++-style demo
+DM00126,Video,Real,Real,0.965,Xception,2025-01-19,None,Synthetic demo
+DM00127,Video,Real,Real,0.925,ResNet50,2025-02-25,None,DFDC-style demo
+DM00128,Video,Real,Real,0.738,EfficientNet,2025-11-11,None,DFDC-style demo
+DM00129,Image,Deepfake,Deepfake,0.973,EfficientNet,2025-11-04,Face Reenactment,FaceForensics++-style demo
+DM00130,Image,Deepfake,Deepfake,0.937,Xception,2025-03-25,Face Reenactment,FaceForensics++-style demo
+DM00131,Image,Deepfake,Deepfake,0.841,Xception,2025-02-24,Face Swap,DFDC-style demo
+DM00132,Video,Real,Real,0.698,MobileNetV3,2025-09-15,None,FaceForensics++-style demo
+DM00133,Video,Real,Real,0.87,Xception,2025-07-27,None,DFDC-style demo
+DM00134,Video,Deepfake,Real,0.641,MobileNetV3,2025-10-10,Voice Cloning,DFDC-style demo
+DM00135,Video,Deepfake,Deepfake,0.768,MobileNetV3,2025-12-26,Voice Cloning,DFDC-style demo
+DM00136,Video,Deepfake,Deepfake,0.934,EfficientNet,2025-03-20,Face Reenactment,Synthetic demo
+DM00137,Video,Real,Real,0.804,Xception,2025-08-29,None,Synthetic demo
+DM00138,Video,Deepfake,Real,0.775,EfficientNet,2025-03-28,GAN Generated,DFDC-style demo
+DM00139,Video,Real,Real,0.73,ResNet50,2025-09-10,None,DFDC-style demo
+DM00140,Audio,Real,Real,0.861,Xception,2025-07-29,None,Synthetic demo
+DM00141,Image,Deepfake,Deepfake,0.785,EfficientNet,2025-06-13,GAN Generated,FaceForensics++-style demo
+DM00142,Image,Real,Real,0.96,EfficientNet,2025-08-31,None,DFDC-style demo
+DM00143,Video,Deepfake,Deepfake,0.894,Xception,2025-08-11,GAN Generated,Synthetic demo
+DM00144,Video,Deepfake,Real,0.608,ResNet50,2025-10-04,Face Reenactment,Synthetic demo
+DM00145,Image,Real,Real,0.81,ResNet50,2025-12-09,None,DFDC-style demo
+DM00146,Image,Deepfake,Deepfake,0.746,ResNet50,2025-04-07,Face Reenactment,DFDC-style demo
+DM00147,Audio,Real,Real,0.648,MobileNetV3,2025-11-10,None,Synthetic demo
+DM00148,Video,Deepfake,Deepfake,0.593,ResNet50,2025-07-08,Face Reenactment,FaceForensics++-style demo
+DM00149,Video,Deepfake,Real,0.551,MobileNetV3,2025-11-26,Voice Cloning,FaceForensics++-style demo
+DM00150,Image,Real,Real,0.999,Xception,2025-12-27,None,FaceForensics++-style demo
+DM00151,Video,Deepfake,Deepfake,0.999,MobileNetV3,2025-07-28,Voice Cloning,FaceForensics++-style demo
+DM00152,Audio,Real,Real,0.951,Xception,2025-08-08,None,FaceForensics++-style demo
+DM00153,Video,Real,Real,0.902,EfficientNet,2025-01-18,None,FaceForensics++-style demo
+DM00154,Video,Deepfake,Deepfake,0.868,ResNet50,2025-05-06,Face Swap,DFDC-style demo
+DM00155,Video,Real,Real,0.855,MobileNetV3,2025-03-09,None,DFDC-style demo
+DM00156,Audio,Deepfake,Deepfake,0.664,Xception,2025-08-27,Face Swap,DFDC-style demo
+DM00157,Image,Real,Real,0.883,EfficientNet,2025-02-08,None,Synthetic demo
+DM00158,Video,Deepfake,Deepfake,0.984,EfficientNet,2025-03-23,Voice Cloning,FaceForensics++-style demo
+DM00159,Video,Real,Real,0.819,MobileNetV3,2025-11-05,None,DFDC-style demo
+DM00160,Image,Real,Real,0.774,EfficientNet,2025-09-28,None,DFDC-style demo
+DM00161,Image,Real,Real,0.999,MobileNetV3,2025-05-28,None,FaceForensics++-style demo
+DM00162,Image,Real,Real,0.867,MobileNetV3,2025-03-06,None,Synthetic demo
+DM00163,Video,Real,Real,0.959,ResNet50,2025-05-31,None,DFDC-style demo
+DM00164,Video,Deepfake,Deepfake,0.672,MobileNetV3,2025-07-13,GAN Generated,DFDC-style demo
+DM00165,Image,Deepfake,Deepfake,0.999,Xception,2025-10-11,Face Swap,FaceForensics++-style demo
+DM00166,Video,Deepfake,Deepfake,0.905,ResNet50,2025-02-18,Face Reenactment,DFDC-style demo
+DM00167,Video,Deepfake,Deepfake,0.851,EfficientNet,2025-07-22,Face Reenactment,Synthetic demo
+DM00168,Audio,Real,Real,0.909,Xception,2025-01-27,None,FaceForensics++-style demo
+DM00169,Video,Real,Deepfake,0.678,ResNet50,2025-07-14,None,Synthetic demo
+DM00170,Video,Deepfake,Deepfake,0.789,ResNet50,2025-12-03,Voice Cloning,Synthetic demo
+DM00171,Image,Deepfake,Deepfake,0.999,EfficientNet,2025-10-02,Face Swap,DFDC-style demo
+DM00172,Image,Deepfake,Real,0.614,MobileNetV3,2025-01-01,Voice Cloning,Synthetic demo
+DM00173,Video,Deepfake,Deepfake,0.882,Xception,2025-02-25,Face Reenactment,DFDC-style demo
+DM00174,Image,Real,Real,0.819,MobileNetV3,2025-08-29,None,FaceForensics++-style demo
+DM00175,Video,Deepfake,Deepfake,0.934,ResNet50,2025-12-26,Voice Cloning,Synthetic demo
+DM00176,Image,Real,Real,0.92,MobileNetV3,2025-06-14,None,FaceForensics++-style demo
+DM00177,Video,Deepfake,Deepfake,0.991,ResNet50,2025-12-12,Face Reenactment,FaceForensics++-style demo
+DM00178,Image,Deepfake,Real,0.722,EfficientNet,2025-07-05,GAN Generated,DFDC-style demo
+DM00179,Video,Real,Real,0.86,ResNet50,2025-10-29,None,DFDC-style demo
+DM00180,Image,Deepfake,Deepfake,0.737,Xception,2025-10-21,GAN Generated,DFDC-style demo
+DM00181,Video,Deepfake,Deepfake,0.865,MobileNetV3,2025-11-14,Voice Cloning,DFDC-style demo
+DM00182,Image,Real,Deepfake,0.681,EfficientNet,2025-04-14,None,Synthetic demo
+DM00183,Audio,Deepfake,Deepfake,0.86,ResNet50,2025-08-11,GAN Generated,DFDC-style demo
+DM00184,Video,Deepfake,Deepfake,0.807,EfficientNet,2025-09-08,Face Reenactment,Synthetic demo
+DM00185,Video,Deepfake,Real,0.545,MobileNetV3,2025-12-08,Face Swap,Synthetic demo
+DM00186,Image,Deepfake,Deepfake,0.806,ResNet50,2025-05-02,Voice Cloning,Synthetic demo
+DM00187,Audio,Deepfake,Deepfake,0.871,MobileNetV3,2025-09-29,Face Swap,DFDC-style demo
+DM00188,Video,Deepfake,Deepfake,0.872,EfficientNet,2025-08-24,GAN Generated,FaceForensics++-style demo
+DM00189,Video,Real,Real,0.973,ResNet50,2025-07-28,None,DFDC-style demo
+DM00190,Image,Real,Real,0.852,Xception,2025-05-03,None,Synthetic demo
+DM00191,Video,Real,Deepfake,0.549,MobileNetV3,2025-12-12,None,DFDC-style demo
+DM00192,Audio,Deepfake,Real,0.664,EfficientNet,2025-12-09,GAN Generated,DFDC-style demo
+DM00193,Image,Deepfake,Deepfake,0.72,Xception,2025-09-17,Face Reenactment,Synthetic demo
+DM00194,Video,Real,Real,0.939,Xception,2025-06-04,None,Synthetic demo
+DM00195,Audio,Deepfake,Deepfake,0.909,ResNet50,2025-07-08,Face Swap,DFDC-style demo
+DM00196,Video,Real,Real,0.92,MobileNetV3,2025-05-15,None,Synthetic demo
+DM00197,Image,Real,Real,0.99,EfficientNet,2025-10-15,None,FaceForensics++-style demo
+DM00198,Image,Deepfake,Real,0.65,EfficientNet,2025-06-29,Face Swap,FaceForensics++-style demo
+DM00199,Video,Real,Real,0.761,MobileNetV3,2025-07-06,None,DFDC-style demo
+DM00200,Image,Real,Real,0.833,Xception,2025-06-09,None,Synthetic demo
+DM00201,Video,Real,Deepfake,0.551,MobileNetV3,2025-07-21,None,FaceForensics++-style demo
+DM00202,Video,Deepfake,Deepfake,0.866,Xception,2025-04-30,Face Swap,Synthetic demo
+DM00203,Video,Deepfake,Deepfake,0.66,ResNet50,2025-08-17,Voice Cloning,DFDC-style demo
+DM00204,Video,Deepfake,Deepfake,0.962,MobileNetV3,2025-01-17,Face Swap,Synthetic demo
+DM00205,Video,Real,Real,0.93,ResNet50,2025-12-28,None,Synthetic demo
+DM00206,Audio,Deepfake,Deepfake,0.741,EfficientNet,2025-11-15,Voice Cloning,FaceForensics++-style demo
+DM00207,Image,Real,Real,0.774,ResNet50,2025-05-21,None,Synthetic demo
+DM00208,Video,Deepfake,Deepfake,0.669,EfficientNet,2025-08-15,Face Swap,DFDC-style demo
+DM00209,Image,Real,Real,0.875,EfficientNet,2025-10-04,None,Synthetic demo
+DM00210,Video,Deepfake,Deepfake,0.923,EfficientNet,2025-07-25,Face Reenactment,FaceForensics++-style demo
+DM00211,Image,Real,Real,0.921,Xception,2025-11-03,None,Synthetic demo
+DM00212,Audio,Deepfake,Deepfake,0.999,MobileNetV3,2025-06-23,Face Reenactment,FaceForensics++-style demo
+DM00213,Video,Real,Real,0.728,EfficientNet,2025-09-06,None,DFDC-style demo
+DM00214,Video,Real,Real,0.793,EfficientNet,2025-05-06,None,FaceForensics++-style demo
+DM00215,Video,Real,Real,0.811,ResNet50,2025-05-11,None,Synthetic demo
+DM00216,Video,Deepfake,Deepfake,0.635,MobileNetV3,2025-02-09,Voice Cloning,FaceForensics++-style demo
+DM00217,Image,Deepfake,Deepfake,0.938,Xception,2025-10-27,Face Swap,FaceForensics++-style demo
+DM00218,Video,Real,Deepfake,0.696,Xception,2025-12-01,None,Synthetic demo
+DM00219,Video,Real,Real,0.632,MobileNetV3,2025-12-24,None,Synthetic demo
+DM00220,Video,Real,Real,0.917,EfficientNet,2025-03-21,None,DFDC-style demo
+DM00221,Video,Real,Real,0.807,MobileNetV3,2025-11-13,None,FaceForensics++-style demo
+DM00222,Audio,Deepfake,Deepfake,0.704,EfficientNet,2025-12-07,Voice Cloning,DFDC-style demo
+DM00223,Video,Deepfake,Deepfake,0.797,EfficientNet,2025-08-29,Face Reenactment,Synthetic demo
+DM00224,Video,Real,Real,0.96,EfficientNet,2025-12-20,None,FaceForensics++-style demo
+DM00225,Image,Real,Real,0.776,MobileNetV3,2025-07-25,None,Synthetic demo
+DM00226,Image,Deepfake,Real,0.603,MobileNetV3,2025-01-20,Voice Cloning,DFDC-style demo
+DM00227,Video,Deepfake,Deepfake,0.896,MobileNetV3,2025-01-15,GAN Generated,DFDC-style demo
+DM00228,Image,Deepfake,Deepfake,0.866,Xception,2025-07-01,Face Swap,FaceForensics++-style demo
+DM00229,Image,Real,Real,0.942,MobileNetV3,2025-01-22,None,DFDC-style demo
+DM00230,Video,Real,Real,0.945,EfficientNet,2025-10-10,None,DFDC-style demo
+DM00231,Video,Deepfake,Real,0.5,MobileNetV3,2025-08-05,Voice Cloning,FaceForensics++-style demo
+DM00232,Video,Deepfake,Deepfake,0.983,MobileNetV3,2025-12-25,GAN Generated,Synthetic demo
+DM00233,Video,Real,Real,0.792,EfficientNet,2025-01-26,None,DFDC-style demo
+DM00234,Video,Real,Real,0.711,ResNet50,2025-11-16,None,FaceForensics++-style demo
+DM00235,Image,Real,Real,0.704,ResNet50,2025-02-19,None,DFDC-style demo
+DM00236,Video,Deepfake,Deepfake,0.934,MobileNetV3,2025-06-29,GAN Generated,FaceForensics++-style demo
+DM00237,Video,Real,Real,0.999,ResNet50,2025-12-12,None,DFDC-style demo
+DM00238,Image,Deepfake,Deepfake,0.903,Xception,2025-08-20,Voice Cloning,FaceForensics++-style demo
+DM00239,Audio,Deepfake,Deepfake,0.787,Xception,2025-12-16,Face Reenactment,FaceForensics++-style demo
+DM00240,Video,Deepfake,Deepfake,0.895,EfficientNet,2025-12-08,Face Reenactment,DFDC-style demo
+DM00241,Video,Real,Deepfake,0.599,MobileNetV3,2025-09-16,None,FaceForensics++-style demo
+DM00242,Audio,Deepfake,Deepfake,0.822,MobileNetV3,2025-07-07,Face Swap,DFDC-style demo
+DM00243,Image,Deepfake,Deepfake,0.709,Xception,2025-02-16,Face Swap,Synthetic demo
+DM00244,Video,Deepfake,Deepfake,0.916,EfficientNet,2025-05-22,Voice Cloning,FaceForensics++-style demo
+DM00245,Image,Deepfake,Deepfake,0.828,Xception,2025-11-11,Voice Cloning,FaceForensics++-style demo
+DM00246,Video,Real,Real,0.894,Xception,2025-05-23,None,Synthetic demo
+DM00247,Video,Deepfake,Deepfake,0.673,EfficientNet,2025-01-13,Face Swap,DFDC-style demo
+DM00248,Video,Real,Deepfake,0.5,MobileNetV3,2025-01-15,None,DFDC-style demo
+DM00249,Video,Real,Real,0.929,EfficientNet,2025-02-26,None,FaceForensics++-style demo
+DM00250,Image,Deepfake,Deepfake,0.999,MobileNetV3,2025-03-15,Voice Cloning,FaceForensics++-style demo
+DM00251,Video,Deepfake,Deepfake,0.96,MobileNetV3,2025-02-03,Face Swap,FaceForensics++-style demo
+DM00252,Image,Real,Real,0.899,MobileNetV3,2025-08-14,None,DFDC-style demo
+DM00253,Video,Deepfake,Deepfake,0.925,Xception,2025-11-26,GAN Generated,DFDC-style demo
+DM00254,Video,Deepfake,Deepfake,0.884,MobileNetV3,2025-01-12,Face Swap,FaceForensics++-style demo
+DM00255,Video,Deepfake,Deepfake,0.794,EfficientNet,2025-12-22,Voice Cloning,DFDC-style demo
+DM00256,Image,Deepfake,Deepfake,0.999,Xception,2025-01-07,Face Swap,FaceForensics++-style demo
+DM00257,Video,Deepfake,Deepfake,0.849,EfficientNet,2025-09-30,Face Reenactment,Synthetic demo
+DM00258,Image,Deepfake,Deepfake,0.999,EfficientNet,2025-06-08,GAN Generated,FaceForensics++-style demo
+DM00259,Video,Deepfake,Deepfake,0.959,MobileNetV3,2025-05-15,Voice Cloning,FaceForensics++-style demo
+DM00260,Video,Deepfake,Deepfake,0.871,EfficientNet,2025-05-22,Face Reenactment,DFDC-style demo
+DM00261,Image,Deepfake,Deepfake,0.999,Xception,2025-02-06,GAN Generated,Synthetic demo
+DM00262,Video,Real,Real,0.871,EfficientNet,2025-03-14,None,Synthetic demo
+DM00263,Video,Deepfake,Deepfake,0.893,MobileNetV3,2025-05-11,Voice Cloning,FaceForensics++-style demo
+DM00264,Video,Real,Real,0.753,EfficientNet,2025-02-24,None,DFDC-style demo
+DM00265,Image,Deepfake,Deepfake,0.742,Xception,2025-06-10,Voice Cloning,Synthetic demo
+DM00266,Video,Real,Real,0.91,EfficientNet,2025-05-12,None,Synthetic demo
+DM00267,Video,Deepfake,Deepfake,0.915,Xception,2025-04-10,Face Swap,Synthetic demo
+DM00268,Video,Real,Real,0.789,EfficientNet,2025-05-14,None,FaceForensics++-style demo
+DM00269,Audio,Deepfake,Deepfake,0.837,Xception,2025-10-31,Voice Cloning,Synthetic demo
+DM00270,Video,Deepfake,Deepfake,0.647,EfficientNet,2025-06-21,Face Reenactment,FaceForensics++-style demo
+DM00271,Video,Real,Real,0.999,EfficientNet,2025-07-27,None,Synthetic demo
+DM00272,Image,Deepfake,Deepfake,0.834,Xception,2025-12-30,Voice Cloning,DFDC-style demo
+DM00273,Video,Real,Real,0.836,EfficientNet,2025-06-07,None,FaceForensics++-style demo
+DM00274,Video,Deepfake,Deepfake,0.788,ResNet50,2025-08-18,Face Reenactment,Synthetic demo
+DM00275,Image,Real,Real,0.937,Xception,2025-11-01,None,DFDC-style demo
+DM00276,Audio,Real,Real,0.778,MobileNetV3,2025-12-31,None,Synthetic demo
+DM00277,Audio,Real,Real,0.933,MobileNetV3,2025-04-11,None,Synthetic demo
+DM00278,Image,Real,Real,0.859,EfficientNet,2025-09-27,None,Synthetic demo
+DM00279,Video,Real,Deepfake,0.675,ResNet50,2025-01-02,None,DFDC-style demo
+DM00280,Image,Deepfake,Deepfake,0.698,Xception,2025-02-02,Voice Cloning,DFDC-style demo
+DM00281,Video,Real,Real,0.721,EfficientNet,2025-09-28,None,Synthetic demo
+DM00282,Audio,Deepfake,Deepfake,0.892,ResNet50,2025-03-30,GAN Generated,Synthetic demo
+DM00283,Image,Real,Real,0.986,MobileNetV3,2025-09-24,None,DFDC-style demo
+DM00284,Video,Real,Real,0.88,Xception,2025-03-19,None,Synthetic demo
+DM00285,Video,Deepfake,Deepfake,0.868,ResNet50,2025-01-09,Face Reenactment,Synthetic demo
+DM00286,Image,Real,Real,0.784,MobileNetV3,2025-03-24,None,DFDC-style demo
+DM00287,Image,Deepfake,Real,0.753,Xception,2025-03-18,Face Swap,DFDC-style demo
+DM00288,Video,Real,Deepfake,0.518,MobileNetV3,2025-02-06,None,FaceForensics++-style demo
+DM00289,Image,Deepfake,Real,0.5,ResNet50,2025-12-22,Face Swap,FaceForensics++-style demo
+DM00290,Image,Deepfake,Deepfake,0.619,Xception,2025-06-04,GAN Generated,DFDC-style demo
+DM00291,Video,Real,Real,0.842,EfficientNet,2025-07-03,None,Synthetic demo
+DM00292,Video,Deepfake,Deepfake,0.836,MobileNetV3,2025-09-26,Voice Cloning,Synthetic demo
+DM00293,Audio,Deepfake,Real,0.879,Xception,2025-09-21,Face Swap,FaceForensics++-style demo
+DM00294,Video,Deepfake,Deepfake,0.882,EfficientNet,2025-12-27,Face Swap,FaceForensics++-style demo
+DM00295,Image,Real,Real,0.7,MobileNetV3,2025-06-25,None,Synthetic demo
+DM00296,Video,Real,Real,0.896,Xception,2025-10-09,None,Synthetic demo
+DM00297,Video,Real,Real,0.806,MobileNetV3,2025-08-09,None,FaceForensics++-style demo
+DM00298,Image,Real,Real,0.846,EfficientNet,2025-05-08,None,FaceForensics++-style demo
+DM00299,Image,Real,Real,0.722,MobileNetV3,2025-03-23,None,Synthetic demo
+DM00300,Video,Deepfake,Deepfake,0.999,EfficientNet,2025-10-18,Face Swap,DFDC-style demo
+DM00301,Image,Real,Real,0.627,EfficientNet,2025-12-16,None,Synthetic demo
+DM00302,Video,Deepfake,Deepfake,0.844,ResNet50,2025-08-22,Face Swap,Synthetic demo
+DM00303,Video,Real,Real,0.759,MobileNetV3,2025-03-03,None,Synthetic demo
+DM00304,Video,Deepfake,Deepfake,0.965,MobileNetV3,2025-03-10,Face Reenactment,DFDC-style demo
+DM00305,Video,Real,Real,0.766,Xception,2025-12-28,None,Synthetic demo
+DM00306,Image,Deepfake,Deepfake,0.839,ResNet50,2025-11-18,Face Reenactment,Synthetic demo
+DM00307,Video,Deepfake,Deepfake,0.778,ResNet50,2025-06-20,Face Swap,Synthetic demo
+DM00308,Video,Real,Real,0.729,EfficientNet,2025-12-14,None,Synthetic demo
+DM00309,Image,Deepfake,Deepfake,0.949,MobileNetV3,2025-06-15,Face Swap,Synthetic demo
+DM00310,Video,Deepfake,Deepfake,0.923,Xception,2025-04-14,Face Reenactment,FaceForensics++-style demo
+DM00311,Video,Deepfake,Deepfake,0.782,Xception,2025-07-24,GAN Generated,Synthetic demo
+DM00312,Video,Real,Real,0.944,MobileNetV3,2025-06-13,None,DFDC-style demo
+DM00313,Video,Deepfake,Deepfake,0.867,EfficientNet,2025-10-30,Voice Cloning,Synthetic demo
+DM00314,Video,Deepfake,Deepfake,0.881,EfficientNet,2025-12-05,GAN Generated,FaceForensics++-style demo
+DM00315,Video,Deepfake,Deepfake,0.762,ResNet50,2025-07-08,Face Reenactment,FaceForensics++-style demo
+DM00316,Audio,Deepfake,Deepfake,0.962,EfficientNet,2025-06-14,GAN Generated,DFDC-style demo
+DM00317,Video,Real,Real,0.675,Xception,2025-09-16,None,DFDC-style demo
+DM00318,Audio,Deepfake,Deepfake,0.856,MobileNetV3,2025-03-13,Face Swap,DFDC-style demo
+DM00319,Image,Deepfake,Deepfake,0.908,EfficientNet,2025-12-11,Face Reenactment,FaceForensics++-style demo
+DM00320,Audio,Deepfake,Deepfake,0.887,EfficientNet,2025-05-08,Voice Cloning,DFDC-style demo
+DM00321,Audio,Real,Deepfake,0.688,ResNet50,2025-08-01,None,FaceForensics++-style demo
+DM00322,Audio,Deepfake,Deepfake,0.772,ResNet50,2025-03-16,Face Reenactment,DFDC-style demo
+DM00323,Audio,Deepfake,Real,0.715,EfficientNet,2025-12-26,Face Reenactment,Synthetic demo
+DM00324,Video,Real,Real,0.869,EfficientNet,2025-07-30,None,FaceForensics++-style demo
+DM00325,Video,Real,Real,0.861,ResNet50,2025-10-01,None,FaceForensics++-style demo
+DM00326,Video,Deepfake,Deepfake,0.748,Xception,2025-03-25,Face Swap,DFDC-style demo
+DM00327,Video,Real,Real,0.83,Xception,2025-09-08,None,DFDC-style demo
+DM00328,Video,Real,Deepfake,0.679,MobileNetV3,2025-08-01,None,FaceForensics++-style demo
+DM00329,Video,Deepfake,Deepfake,0.889,ResNet50,2025-01-27,Face Reenactment,DFDC-style demo
+DM00330,Audio,Real,Real,0.884,Xception,2025-11-24,None,DFDC-style demo
+DM00331,Video,Deepfake,Real,0.5,Xception,2025-07-24,GAN Generated,DFDC-style demo
+DM00332,Video,Deepfake,Deepfake,0.999,MobileNetV3,2025-06-25,Face Reenactment,Synthetic demo
+DM00333,Image,Real,Real,0.88,EfficientNet,2025-06-10,None,FaceForensics++-style demo
+DM00334,Video,Deepfake,Deepfake,0.644,MobileNetV3,2025-06-23,Voice Cloning,DFDC-style demo
+DM00335,Video,Real,Real,0.815,Xception,2025-02-20,None,Synthetic demo
+DM00336,Audio,Deepfake,Deepfake,0.922,EfficientNet,2025-07-09,Face Swap,Synthetic demo
+DM00337,Audio,Real,Deepfake,0.562,MobileNetV3,2025-10-06,None,DFDC-style demo
+DM00338,Image,Real,Real,0.555,ResNet50,2025-06-25,None,FaceForensics++-style demo
+DM00339,Image,Deepfake,Deepfake,0.963,ResNet50,2025-03-08,Face Swap,Synthetic demo
+DM00340,Video,Deepfake,Real,0.538,ResNet50,2025-01-09,GAN Generated,FaceForensics++-style demo
+DM00341,Video,Real,Deepfake,0.769,EfficientNet,2025-03-22,None,DFDC-style demo
+DM00342,Video,Deepfake,Deepfake,0.78,Xception,2025-11-07,Face Swap,FaceForensics++-style demo
+DM00343,Image,Real,Deepfake,0.602,MobileNetV3,2025-06-14,None,DFDC-style demo
+DM00344,Video,Deepfake,Deepfake,0.866,MobileNetV3,2025-02-21,Face Reenactment,DFDC-style demo
+DM00345,Video,Real,Real,0.951,Xception,2025-11-05,None,Synthetic demo
+DM00346,Video,Deepfake,Deepfake,0.833,MobileNetV3,2025-11-20,Face Reenactment,DFDC-style demo
+DM00347,Video,Deepfake,Deepfake,0.817,Xception,2025-04-15,GAN Generated,Synthetic demo
+DM00348,Video,Deepfake,Deepfake,0.726,EfficientNet,2025-01-12,Face Reenactment,DFDC-style demo
+DM00349,Video,Real,Real,0.909,ResNet50,2025-04-29,None,FaceForensics++-style demo
+DM00350,Video,Deepfake,Deepfake,0.831,Xception,2025-08-19,Face Reenactment,FaceForensics++-style demo
+DM00351,Video,Real,Real,0.915,MobileNetV3,2025-06-03,None,DFDC-style demo
+DM00352,Image,Deepfake,Deepfake,0.851,Xception,2025-04-14,Voice Cloning,DFDC-style demo
+DM00353,Video,Deepfake,Deepfake,0.885,MobileNetV3,2025-06-12,Face Reenactment,Synthetic demo
+DM00354,Video,Deepfake,Deepfake,0.923,EfficientNet,2025-06-15,Face Swap,DFDC-style demo
+DM00355,Video,Deepfake,Deepfake,0.999,EfficientNet,2025-02-17,Face Swap,Synthetic demo
+DM00356,Video,Deepfake,Real,0.641,EfficientNet,2025-06-04,GAN Generated,Synthetic demo
+DM00357,Video,Real,Deepfake,0.5,MobileNetV3,2025-02-17,None,DFDC-style demo
+DM00358,Video,Deepfake,Real,0.591,MobileNetV3,2025-09-15,Face Reenactment,DFDC-style demo
+DM00359,Video,Real,Real,0.96,EfficientNet,2025-05-24,None,FaceForensics++-style demo
+DM00360,Video,Real,Real,0.999,ResNet50,2025-06-17,None,FaceForensics++-style demo
+DM00361,Video,Real,Real,0.87,Xception,2025-11-08,None,FaceForensics++-style demo
+DM00362,Video,Real,Real,0.999,EfficientNet,2025-09-05,None,Synthetic demo
+DM00363,Audio,Real,Real,0.8,EfficientNet,2025-10-22,None,FaceForensics++-style demo
+DM00364,Video,Deepfake,Deepfake,0.829,ResNet50,2025-03-01,GAN Generated,Synthetic demo
+DM00365,Video,Deepfake,Deepfake,0.826,Xception,2025-12-05,Face Swap,Synthetic demo
+DM00366,Video,Real,Real,0.803,Xception,2025-04-10,None,DFDC-style demo
+DM00367,Video,Real,Real,0.901,EfficientNet,2025-05-21,None,FaceForensics++-style demo
+DM00368,Image,Real,Deepfake,0.718,Xception,2025-01-17,None,FaceForensics++-style demo
+DM00369,Image,Deepfake,Deepfake,0.923,MobileNetV3,2025-06-24,Face Reenactment,Synthetic demo
+DM00370,Image,Deepfake,Deepfake,0.78,Xception,2025-06-29,Voice Cloning,DFDC-style demo
+DM00371,Video,Deepfake,Deepfake,0.937,EfficientNet,2025-09-02,Voice Cloning,Synthetic demo
+DM00372,Image,Deepfake,Deepfake,0.881,MobileNetV3,2025-12-24,GAN Generated,FaceForensics++-style demo
+DM00373,Video,Real,Real,0.834,ResNet50,2025-06-13,None,DFDC-style demo
+DM00374,Image,Real,Real,0.916,MobileNetV3,2025-09-28,None,FaceForensics++-style demo
+DM00375,Video,Real,Real,0.999,EfficientNet,2025-04-04,None,FaceForensics++-style demo
+DM00376,Image,Real,Real,0.999,ResNet50,2025-01-03,None,Synthetic demo
+DM00377,Video,Deepfake,Deepfake,0.945,ResNet50,2025-03-24,Voice Cloning,Synthetic demo
+DM00378,Audio,Deepfake,Deepfake,0.899,EfficientNet,2025-05-20,Face Reenactment,Synthetic demo
+DM00379,Image,Real,Real,0.873,EfficientNet,2025-08-07,None,DFDC-style demo
+DM00380,Video,Deepfake,Real,0.7,EfficientNet,2025-12-09,Face Reenactment,DFDC-style demo
+DM00381,Image,Deepfake,Deepfake,0.766,EfficientNet,2025-06-11,Face Reenactment,Synthetic demo
+DM00382,Image,Deepfake,Real,0.765,MobileNetV3,2025-06-26,Face Reenactment,Synthetic demo
+DM00383,Audio,Deepfake,Deepfake,0.752,Xception,2025-04-25,Face Reenactment,Synthetic demo
+DM00384,Image,Real,Real,0.908,EfficientNet,2025-08-12,None,DFDC-style demo
+DM00385,Video,Real,Real,0.674,Xception,2025-08-27,None,Synthetic demo
+DM00386,Image,Deepfake,Deepfake,0.999,MobileNetV3,2025-02-19,Face Reenactment,Synthetic demo
+DM00387,Video,Real,Real,0.864,ResNet50,2025-08-31,None,FaceForensics++-style demo
+DM00388,Image,Real,Real,0.779,ResNet50,2025-04-06,None,Synthetic demo
+DM00389,Video,Deepfake,Real,0.611,ResNet50,2025-08-03,Face Reenactment,DFDC-style demo
+DM00390,Video,Deepfake,Deepfake,0.958,MobileNetV3,2025-06-06,GAN Generated,Synthetic demo
+DM00391,Video,Real,Real,0.861,EfficientNet,2025-01-11,None,FaceForensics++-style demo
+DM00392,Image,Deepfake,Deepfake,0.869,MobileNetV3,2025-08-04,Voice Cloning,Synthetic demo
+DM00393,Video,Deepfake,Deepfake,0.999,Xception,2025-10-01,Face Swap,FaceForensics++-style demo
+DM00394,Video,Deepfake,Deepfake,0.768,Xception,2025-09-10,Face Swap,DFDC-style demo
+DM00395,Video,Deepfake,Deepfake,0.983,ResNet50,2025-03-02,Voice Cloning,Synthetic demo
+DM00396,Video,Deepfake,Deepfake,0.702,Xception,2025-08-14,Face Reenactment,DFDC-style demo
+DM00397,Audio,Real,Real,0.928,MobileNetV3,2025-09-24,None,DFDC-style demo
+DM00398,Video,Deepfake,Deepfake,0.968,EfficientNet,2025-07-10,Voice Cloning,FaceForensics++-style demo
+DM00399,Video,Deepfake,Deepfake,0.908,MobileNetV3,2025-05-21,Face Reenactment,DFDC-style demo
+DM00400,Image,Real,Real,0.814,EfficientNet,2025-11-04,None,DFDC-style demo
+DM00401,Video,Real,Real,0.554,Xception,2025-05-28,None,DFDC-style demo
+DM00402,Video,Real,Real,0.984,Xception,2025-02-26,None,FaceForensics++-style demo
+DM00403,Video,Deepfake,Deepfake,0.93,EfficientNet,2025-10-31,Face Swap,FaceForensics++-style demo
+DM00404,Video,Deepfake,Deepfake,0.98,ResNet50,2025-12-13,Face Swap,DFDC-style demo
+DM00405,Image,Deepfake,Deepfake,0.809,Xception,2025-04-20,Face Swap,DFDC-style demo
+DM00406,Video,Real,Real,0.897,ResNet50,2025-11-08,None,DFDC-style demo
+DM00407,Video,Deepfake,Deepfake,0.943,MobileNetV3,2025-12-28,Voice Cloning,Synthetic demo
+DM00408,Image,Deepfake,Deepfake,0.831,Xception,2025-08-31,Face Swap,Synthetic demo
+DM00409,Video,Real,Real,0.986,EfficientNet,2025-09-12,None,DFDC-style demo
+DM00410,Video,Real,Deepfake,0.787,MobileNetV3,2025-05-14,None,FaceForensics++-style demo
+DM00411,Image,Deepfake,Deepfake,0.857,Xception,2025-03-28,Face Swap,DFDC-style demo
+DM00412,Audio,Deepfake,Deepfake,0.944,Xception,2025-01-17,Face Reenactment,Synthetic demo
+DM00413,Video,Deepfake,Deepfake,0.763,ResNet50,2025-01-04,GAN Generated,Synthetic demo
+DM00414,Video,Real,Real,0.925,EfficientNet,2025-03-22,None,Synthetic demo
+DM00415,Image,Deepfake,Deepfake,0.875,EfficientNet,2025-09-30,Voice Cloning,DFDC-style demo
+DM00416,Image,Real,Deepfake,0.605,ResNet50,2025-12-07,None,DFDC-style demo
+DM00417,Video,Deepfake,Deepfake,0.772,ResNet50,2025-03-28,Face Reenactment,Synthetic demo
+DM00418,Video,Real,Real,0.999,MobileNetV3,2025-02-25,None,Synthetic demo
+DM00419,Image,Deepfake,Deepfake,0.851,Xception,2025-01-22,Face Swap,Synthetic demo
+DM00420,Video,Deepfake,Deepfake,0.799,MobileNetV3,2025-01-22,GAN Generated,FaceForensics++-style demo
+DM00421,Image,Deepfake,Real,0.711,EfficientNet,2025-01-03,Face Reenactment,DFDC-style demo
+DM00422,Video,Deepfake,Deepfake,0.842,EfficientNet,2025-11-07,Face Reenactment,FaceForensics++-style demo
+DM00423,Image,Deepfake,Deepfake,0.79,EfficientNet,2025-10-19,GAN Generated,FaceForensics++-style demo
+DM00424,Video,Deepfake,Deepfake,0.825,Xception,2025-12-23,GAN Generated,Synthetic demo
+DM00425,Video,Deepfake,Deepfake,0.716,EfficientNet,2025-11-25,Face Swap,Synthetic demo
+DM00426,Video,Deepfake,Deepfake,0.627,MobileNetV3,2025-01-14,GAN Generated,Synthetic demo
+DM00427,Video,Deepfake,Deepfake,0.973,EfficientNet,2025-02-28,Face Reenactment,FaceForensics++-style demo
+DM00428,Video,Deepfake,Deepfake,0.963,EfficientNet,2025-01-14,GAN Generated,Synthetic demo
+DM00429,Image,Real,Real,0.692,MobileNetV3,2025-10-09,None,Synthetic demo
+DM00430,Video,Real,Deepfake,0.647,MobileNetV3,2025-08-25,None,FaceForensics++-style demo
+DM00431,Image,Deepfake,Deepfake,0.822,ResNet50,2025-08-17,Face Swap,Synthetic demo
+DM00432,Video,Deepfake,Deepfake,0.914,EfficientNet,2025-08-29,Voice Cloning,Synthetic demo
+DM00433,Video,Deepfake,Deepfake,0.676,MobileNetV3,2025-04-03,GAN Generated,DFDC-style demo
+DM00434,Video,Real,Real,0.79,EfficientNet,2025-11-02,None,Synthetic demo
+DM00435,Video,Real,Real,0.862,Xception,2025-04-17,None,Synthetic demo
+DM00436,Audio,Real,Real,0.864,MobileNetV3,2025-11-30,None,FaceForensics++-style demo
+DM00437,Image,Deepfake,Real,0.552,ResNet50,2025-01-07,GAN Generated,DFDC-style demo
+DM00438,Video,Real,Real,0.871,MobileNetV3,2025-01-01,None,FaceForensics++-style demo
+DM00439,Video,Real,Real,0.942,MobileNetV3,2025-04-02,None,FaceForensics++-style demo
+DM00440,Video,Real,Real,0.999,Xception,2025-02-09,None,FaceForensics++-style demo
+DM00441,Image,Deepfake,Deepfake,0.885,EfficientNet,2025-04-04,Face Reenactment,FaceForensics++-style demo
+DM00442,Image,Real,Real,0.896,MobileNetV3,2025-08-14,None,Synthetic demo
+DM00443,Video,Real,Real,0.882,ResNet50,2025-01-30,None,Synthetic demo
+DM00444,Image,Real,Real,0.916,ResNet50,2025-07-23,None,DFDC-style demo
+DM00445,Image,Deepfake,Real,0.619,ResNet50,2025-02-14,Voice Cloning,DFDC-style demo
+DM00446,Video,Real,Real,0.823,MobileNetV3,2025-11-13,None,FaceForensics++-style demo
+DM00447,Video,Real,Real,0.875,Xception,2025-06-14,None,Synthetic demo
+DM00448,Video,Real,Deepfake,0.5,ResNet50,2025-05-16,None,FaceForensics++-style demo
+DM00449,Video,Deepfake,Deepfake,0.939,ResNet50,2025-09-15,Voice Cloning,Synthetic demo
+DM00450,Video,Real,Real,0.91,Xception,2025-02-22,None,DFDC-style demo
+DM00451,Image,Deepfake,Deepfake,0.822,EfficientNet,2025-06-29,GAN Generated,DFDC-style demo
+DM00452,Image,Real,Real,0.896,EfficientNet,2025-05-09,None,Synthetic demo
+DM00453,Audio,Deepfake,Deepfake,0.88,EfficientNet,2025-09-18,Face Swap,FaceForensics++-style demo
+DM00454,Video,Real,Real,0.999,Xception,2025-04-16,None,Synthetic demo
+DM00455,Video,Deepfake,Deepfake,0.987,MobileNetV3,2025-06-06,Face Swap,DFDC-style demo
+DM00456,Image,Real,Real,0.894,MobileNetV3,2025-04-15,None,Synthetic demo
+DM00457,Image,Real,Real,0.922,MobileNetV3,2025-11-18,None,DFDC-style demo
+DM00458,Video,Deepfake,Deepfake,0.778,MobileNetV3,2025-10-25,Face Swap,Synthetic demo
+DM00459,Video,Real,Real,0.806,MobileNetV3,2025-04-25,None,Synthetic demo
+DM00460,Video,Real,Real,0.761,MobileNetV3,2025-05-24,None,FaceForensics++-style demo
+DM00461,Video,Real,Real,0.942,MobileNetV3,2025-07-26,None,FaceForensics++-style demo
+DM00462,Video,Real,Real,0.953,EfficientNet,2025-06-22,None,Synthetic demo
+DM00463,Video,Deepfake,Real,0.661,MobileNetV3,2025-10-20,GAN Generated,DFDC-style demo
+DM00464,Image,Real,Real,0.778,ResNet50,2025-03-04,None,DFDC-style demo
+DM00465,Video,Deepfake,Deepfake,0.974,Xception,2025-07-01,Voice Cloning,Synthetic demo
+DM00466,Video,Real,Real,0.926,MobileNetV3,2025-10-27,None,Synthetic demo
+DM00467,Video,Deepfake,Deepfake,0.999,ResNet50,2025-10-24,GAN Generated,FaceForensics++-style demo
+DM00468,Video,Real,Real,0.999,MobileNetV3,2025-01-27,None,DFDC-style demo
+DM00469,Image,Real,Real,0.858,MobileNetV3,2025-02-20,None,FaceForensics++-style demo
+DM00470,Video,Real,Real,0.905,MobileNetV3,2025-04-02,None,FaceForensics++-style demo
+DM00471,Image,Real,Real,0.872,EfficientNet,2025-03-03,None,DFDC-style demo
+DM00472,Video,Deepfake,Deepfake,0.999,EfficientNet,2025-04-20,GAN Generated,FaceForensics++-style demo
+DM00473,Video,Deepfake,Deepfake,0.911,EfficientNet,2025-07-13,Face Swap,Synthetic demo
+DM00474,Video,Deepfake,Deepfake,0.791,Xception,2025-10-07,Face Swap,DFDC-style demo
+DM00475,Video,Real,Real,0.989,Xception,2025-01-13,None,Synthetic demo
+DM00476,Image,Deepfake,Deepfake,0.999,Xception,2025-07-05,Face Swap,Synthetic demo
+DM00477,Image,Deepfake,Real,0.726,ResNet50,2025-08-03,GAN Generated,DFDC-style demo
+DM00478,Video,Real,Real,0.9,ResNet50,2025-12-11,None,Synthetic demo
+DM00479,Image,Real,Deepfake,0.711,MobileNetV3,2025-03-22,None,Synthetic demo
+DM00480,Video,Real,Real,0.876,ResNet50,2025-08-25,None,FaceForensics++-style demo
+DM00481,Image,Real,Real,0.687,Xception,2025-10-06,None,Synthetic demo
+DM00482,Audio,Deepfake,Deepfake,0.999,ResNet50,2025-09-16,GAN Generated,DFDC-style demo
+DM00483,Image,Deepfake,Deepfake,0.857,Xception,2025-11-07,Voice Cloning,FaceForensics++-style demo
+DM00484,Audio,Deepfake,Deepfake,0.775,MobileNetV3,2025-06-14,Voice Cloning,FaceForensics++-style demo
+DM00485,Video,Real,Real,0.965,EfficientNet,2025-03-31,None,Synthetic demo
+DM00486,Image,Real,Real,0.899,Xception,2025-06-12,None,DFDC-style demo
+DM00487,Video,Deepfake,Deepfake,0.924,ResNet50,2025-10-02,Face Reenactment,DFDC-style demo
+DM00488,Audio,Deepfake,Real,0.587,ResNet50,2025-01-21,Face Swap,FaceForensics++-style demo
+DM00489,Image,Real,Real,0.943,MobileNetV3,2025-10-24,None,FaceForensics++-style demo
+DM00490,Image,Deepfake,Deepfake,0.817,EfficientNet,2025-08-23,Face Reenactment,FaceForensics++-style demo
+DM00491,Image,Real,Real,0.759,EfficientNet,2025-10-04,None,DFDC-style demo
+DM00492,Video,Real,Real,0.869,EfficientNet,2025-08-03,None,Synthetic demo
+DM00493,Video,Real,Real,0.999,EfficientNet,2025-07-15,None,Synthetic demo
+DM00494,Video,Deepfake,Deepfake,0.803,EfficientNet,2025-12-24,GAN Generated,FaceForensics++-style demo
+DM00495,Video,Deepfake,Deepfake,0.957,Xception,2025-11-04,Face Reenactment,FaceForensics++-style demo
+DM00496,Video,Deepfake,Deepfake,0.668,EfficientNet,2025-01-07,Voice Cloning,DFDC-style demo
+DM00497,Video,Real,Real,0.818,MobileNetV3,2025-02-13,None,DFDC-style demo
+DM00498,Video,Real,Real,0.938,ResNet50,2025-04-23,None,DFDC-style demo
+DM00499,Video,Deepfake,Real,0.537,EfficientNet,2025-09-16,Face Swap,DFDC-style demo
+DM00500,Video,Real,Real,0.999,MobileNetV3,2025-12-25,None,Synthetic demo
+DM00501,Video,Deepfake,Deepfake,0.849,Xception,2025-08-16,Voice Cloning,FaceForensics++-style demo
+DM00502,Audio,Real,Real,0.843,MobileNetV3,2025-04-20,None,Synthetic demo
+DM00503,Video,Real,Real,0.803,EfficientNet,2025-12-03,None,FaceForensics++-style demo
+DM00504,Video,Deepfake,Deepfake,0.997,ResNet50,2025-02-26,Face Reenactment,Synthetic demo
+DM00505,Audio,Deepfake,Deepfake,0.826,Xception,2025-01-03,GAN Generated,FaceForensics++-style demo
+DM00506,Image,Deepfake,Deepfake,0.751,Xception,2025-08-03,Face Reenactment,FaceForensics++-style demo
+DM00507,Video,Real,Deepfake,0.697,ResNet50,2025-10-15,None,FaceForensics++-style demo
+DM00508,Video,Real,Real,0.636,ResNet50,2025-02-01,None,Synthetic demo
+DM00509,Video,Deepfake,Deepfake,0.949,Xception,2025-04-14,GAN Generated,FaceForensics++-style demo
+DM00510,Image,Deepfake,Deepfake,0.874,MobileNetV3,2025-02-26,Voice Cloning,FaceForensics++-style demo
+DM00511,Video,Deepfake,Deepfake,0.794,MobileNetV3,2025-02-27,GAN Generated,FaceForensics++-style demo
+DM00512,Video,Real,Real,0.774,MobileNetV3,2025-05-04,None,DFDC-style demo
+DM00513,Video,Real,Real,0.819,Xception,2025-07-29,None,DFDC-style demo
+DM00514,Video,Deepfake,Deepfake,0.812,Xception,2025-10-27,Face Reenactment,DFDC-style demo
+DM00515,Video,Deepfake,Deepfake,0.999,ResNet50,2025-04-12,Voice Cloning,DFDC-style demo
+DM00516,Video,Real,Real,0.882,Xception,2025-03-17,None,FaceForensics++-style demo
+DM00517,Video,Deepfake,Deepfake,0.888,MobileNetV3,2025-01-19,Voice Cloning,FaceForensics++-style demo
+DM00518,Audio,Deepfake,Deepfake,0.966,Xception,2025-08-22,Face Swap,FaceForensics++-style demo
+DM00519,Video,Real,Real,0.785,EfficientNet,2025-09-30,None,FaceForensics++-style demo
+DM00520,Image,Real,Real,0.847,Xception,2025-06-28,None,Synthetic demo
+DM00521,Image,Deepfake,Real,0.523,ResNet50,2025-08-01,Face Reenactment,DFDC-style demo
+DM00522,Image,Real,Real,0.758,EfficientNet,2025-05-24,None,DFDC-style demo
+DM00523,Video,Real,Real,0.733,EfficientNet,2025-08-22,None,FaceForensics++-style demo
+DM00524,Video,Deepfake,Deepfake,0.999,EfficientNet,2025-02-17,Face Swap,Synthetic demo
+DM00525,Video,Deepfake,Deepfake,0.857,MobileNetV3,2025-03-28,Face Swap,Synthetic demo
+DM00526,Image,Deepfake,Real,0.562,EfficientNet,2025-04-25,Face Reenactment,FaceForensics++-style demo
+DM00527,Image,Deepfake,Deepfake,0.84,MobileNetV3,2025-01-10,Face Swap,Synthetic demo
+DM00528,Video,Deepfake,Deepfake,0.999,MobileNetV3,2025-07-04,Face Reenactment,DFDC-style demo
+DM00529,Video,Deepfake,Real,0.879,MobileNetV3,2025-01-26,Face Reenactment,FaceForensics++-style demo
+DM00530,Image,Real,Real,0.827,ResNet50,2025-03-08,None,FaceForensics++-style demo
+DM00531,Image,Deepfake,Real,0.594,MobileNetV3,2025-11-14,Face Swap,DFDC-style demo
+DM00532,Video,Deepfake,Deepfake,0.825,ResNet50,2025-03-23,Face Swap,DFDC-style demo
+DM00533,Video,Deepfake,Deepfake,0.966,MobileNetV3,2025-03-16,Voice Cloning,Synthetic demo
+DM00534,Audio,Deepfake,Real,0.79,MobileNetV3,2025-11-07,Face Swap,Synthetic demo
+DM00535,Video,Real,Real,0.806,Xception,2025-12-09,None,Synthetic demo
+DM00536,Image,Real,Real,0.917,Xception,2025-12-17,None,FaceForensics++-style demo
+DM00537,Video,Deepfake,Deepfake,0.85,EfficientNet,2025-12-09,Face Swap,FaceForensics++-style demo
+DM00538,Video,Deepfake,Deepfake,0.811,ResNet50,2025-08-19,Face Reenactment,Synthetic demo
+DM00539,Video,Real,Real,0.949,EfficientNet,2025-10-16,None,FaceForensics++-style demo
+DM00540,Video,Real,Real,0.815,ResNet50,2025-03-12,None,Synthetic demo
+DM00541,Audio,Deepfake,Deepfake,0.978,MobileNetV3,2025-02-05,GAN Generated,FaceForensics++-style demo
+DM00542,Video,Deepfake,Deepfake,0.886,MobileNetV3,2025-10-11,Face Swap,FaceForensics++-style demo
+DM00543,Video,Deepfake,Deepfake,0.703,Xception,2025-10-29,Face Reenactment,DFDC-style demo
+DM00544,Video,Deepfake,Deepfake,0.734,ResNet50,2025-01-01,Face Reenactment,Synthetic demo
+DM00545,Video,Real,Real,0.808,Xception,2025-10-13,None,Synthetic demo
+DM00546,Audio,Real,Real,0.957,MobileNetV3,2025-12-25,None,DFDC-style demo
+DM00547,Video,Deepfake,Deepfake,0.747,ResNet50,2025-03-10,Face Swap,DFDC-style demo
+DM00548,Image,Deepfake,Deepfake,0.808,MobileNetV3,2025-12-26,GAN Generated,DFDC-style demo
+DM00549,Video,Real,Real,0.936,MobileNetV3,2025-10-05,None,DFDC-style demo
+DM00550,Video,Deepfake,Deepfake,0.999,MobileNetV3,2025-02-23,Face Swap,Synthetic demo
+DM00551,Video,Real,Real,0.778,ResNet50,2025-04-16,None,FaceForensics++-style demo
+DM00552,Video,Deepfake,Deepfake,0.884,ResNet50,2025-07-22,Face Reenactment,FaceForensics++-style demo
+DM00553,Audio,Deepfake,Deepfake,0.927,MobileNetV3,2025-12-01,Voice Cloning,Synthetic demo
+DM00554,Video,Real,Real,0.748,EfficientNet,2025-08-17,None,FaceForensics++-style demo
+DM00555,Video,Deepfake,Deepfake,0.999,MobileNetV3,2025-08-11,Voice Cloning,DFDC-style demo
+DM00556,Video,Real,Real,0.849,Xception,2025-05-01,None,DFDC-style demo
+DM00557,Image,Real,Real,0.902,ResNet50,2025-04-18,None,FaceForensics++-style demo
+DM00558,Video,Deepfake,Deepfake,0.714,Xception,2025-07-07,Face Reenactment,DFDC-style demo
+DM00559,Video,Real,Real,0.796,EfficientNet,2025-12-15,None,FaceForensics++-style demo
+DM00560,Audio,Deepfake,Deepfake,0.966,MobileNetV3,2025-04-20,Voice Cloning,DFDC-style demo
+DM00561,Image,Deepfake,Real,0.726,EfficientNet,2025-06-22,Face Reenactment,FaceForensics++-style demo
+DM00562,Video,Deepfake,Deepfake,0.789,EfficientNet,2025-10-21,Face Reenactment,DFDC-style demo
+DM00563,Video,Real,Real,0.788,ResNet50,2025-01-06,None,FaceForensics++-style demo
+DM00564,Video,Real,Real,0.742,Xception,2025-03-25,None,DFDC-style demo
+DM00565,Video,Deepfake,Deepfake,0.818,Xception,2025-08-23,Face Swap,FaceForensics++-style demo
+DM00566,Video,Deepfake,Deepfake,0.826,MobileNetV3,2025-04-29,Face Swap,FaceForensics++-style demo
+DM00567,Video,Real,Real,0.864,Xception,2025-01-12,None,FaceForensics++-style demo
+DM00568,Video,Deepfake,Deepfake,0.728,Xception,2025-09-23,Face Swap,FaceForensics++-style demo
+DM00569,Audio,Deepfake,Deepfake,0.694,Xception,2025-11-11,Face Reenactment,FaceForensics++-style demo
+DM00570,Video,Real,Real,0.922,Xception,2025-12-11,None,Synthetic demo
+DM00571,Video,Real,Real,0.947,Xception,2025-10-22,None,Synthetic demo
+DM00572,Video,Deepfake,Deepfake,0.745,MobileNetV3,2025-11-13,GAN Generated,DFDC-style demo
+DM00573,Video,Real,Real,0.894,MobileNetV3,2025-04-24,None,DFDC-style demo
+DM00574,Image,Deepfake,Real,0.636,MobileNetV3,2025-05-29,Voice Cloning,FaceForensics++-style demo
+DM00575,Video,Deepfake,Deepfake,0.999,Xception,2025-01-10,GAN Generated,DFDC-style demo
+DM00576,Image,Deepfake,Deepfake,0.999,EfficientNet,2025-04-17,Voice Cloning,Synthetic demo
+DM00577,Video,Real,Real,0.829,MobileNetV3,2025-10-30,None,Synthetic demo
+DM00578,Video,Deepfake,Deepfake,0.668,MobileNetV3,2025-11-23,Voice Cloning,DFDC-style demo
+DM00579,Video,Real,Real,0.999,Xception,2025-06-30,None,FaceForensics++-style demo
+DM00580,Video,Deepfake,Deepfake,0.724,ResNet50,2025-05-07,Face Swap,DFDC-style demo
+DM00581,Image,Real,Real,0.888,EfficientNet,2025-05-16,None,FaceForensics++-style demo
+DM00582,Image,Deepfake,Deepfake,0.854,ResNet50,2025-09-22,Face Swap,FaceForensics++-style demo
+DM00583,Video,Real,Deepfake,0.738,ResNet50,2025-12-01,None,DFDC-style demo
+DM00584,Video,Deepfake,Deepfake,0.816,MobileNetV3,2025-03-15,GAN Generated,Synthetic demo
+DM00585,Video,Deepfake,Deepfake,0.946,MobileNetV3,2025-02-20,Voice Cloning,FaceForensics++-style demo
+DM00586,Audio,Deepfake,Deepfake,0.829,Xception,2025-01-28,Voice Cloning,FaceForensics++-style demo
+DM00587,Image,Real,Real,0.919,ResNet50,2025-01-19,None,Synthetic demo
+DM00588,Video,Deepfake,Deepfake,0.671,EfficientNet,2025-10-15,GAN Generated,FaceForensics++-style demo
+DM00589,Video,Real,Real,0.752,ResNet50,2025-07-06,None,FaceForensics++-style demo
+DM00590,Video,Deepfake,Real,0.5,ResNet50,2025-11-07,Face Swap,DFDC-style demo
+DM00591,Video,Real,Real,0.768,ResNet50,2025-11-15,None,Synthetic demo
+DM00592,Video,Deepfake,Deepfake,0.59,EfficientNet,2025-06-13,Voice Cloning,DFDC-style demo
+DM00593,Video,Real,Real,0.854,Xception,2025-07-25,None,FaceForensics++-style demo
+DM00594,Video,Real,Real,0.732,ResNet50,2025-02-07,None,Synthetic demo
+DM00595,Image,Real,Real,0.706,Xception,2025-09-05,None,DFDC-style demo
+DM00596,Video,Deepfake,Real,0.612,ResNet50,2025-01-13,Face Swap,DFDC-style demo
+DM00597,Video,Deepfake,Deepfake,0.793,MobileNetV3,2025-10-17,Face Swap,FaceForensics++-style demo
+DM00598,Image,Real,Real,0.705,Xception,2025-05-23,None,DFDC-style demo
+DM00599,Video,Real,Real,0.918,MobileNetV3,2025-12-19,None,FaceForensics++-style demo
+DM00600,Video,Deepfake,Real,0.68,EfficientNet,2025-10-29,Voice Cloning,DFDC-style demo
+DM00601,Image,Deepfake,Deepfake,0.931,ResNet50,2025-11-02,Face Swap,DFDC-style demo
+DM00602,Image,Deepfake,Deepfake,0.705,ResNet50,2025-03-18,Voice Cloning,Synthetic demo
+DM00603,Video,Deepfake,Deepfake,0.749,Xception,2025-02-17,Face Reenactment,Synthetic demo
+DM00604,Image,Real,Real,0.983,MobileNetV3,2025-05-21,None,DFDC-style demo
+DM00605,Video,Deepfake,Deepfake,0.898,MobileNetV3,2025-08-12,GAN Generated,Synthetic demo
+DM00606,Image,Real,Deepfake,0.78,ResNet50,2025-12-17,None,FaceForensics++-style demo
+DM00607,Video,Deepfake,Deepfake,0.87,MobileNetV3,2025-03-04,Voice Cloning,FaceForensics++-style demo
+DM00608,Video,Deepfake,Deepfake,0.823,ResNet50,2025-05-20,GAN Generated,Synthetic demo
+DM00609,Image,Real,Real,0.806,Xception,2025-12-24,None,DFDC-style demo
+DM00610,Image,Deepfake,Deepfake,0.999,Xception,2025-09-18,Face Swap,FaceForensics++-style demo
+DM00611,Image,Real,Real,0.87,Xception,2025-04-21,None,FaceForensics++-style demo
+DM00612,Video,Real,Real,0.999,Xception,2025-02-28,None,DFDC-style demo
+DM00613,Video,Deepfake,Deepfake,0.83,EfficientNet,2025-04-13,Voice Cloning,DFDC-style demo
+DM00614,Audio,Deepfake,Deepfake,0.838,MobileNetV3,2025-07-10,Face Reenactment,Synthetic demo
+DM00615,Video,Deepfake,Real,0.771,Xception,2025-10-14,Voice Cloning,Synthetic demo
+DM00616,Video,Deepfake,Deepfake,0.836,ResNet50,2025-03-27,Voice Cloning,DFDC-style demo
+DM00617,Video,Deepfake,Deepfake,0.856,EfficientNet,2025-09-23,Face Reenactment,Synthetic demo
+DM00618,Image,Real,Real,0.992,Xception,2025-10-07,None,FaceForensics++-style demo
+DM00619,Video,Deepfake,Deepfake,0.905,MobileNetV3,2025-06-26,Face Swap,FaceForensics++-style demo
+DM00620,Image,Real,Real,0.797,MobileNetV3,2025-06-23,None,Synthetic demo
+DM00621,Audio,Deepfake,Deepfake,0.905,ResNet50,2025-04-07,Voice Cloning,DFDC-style demo
+DM00622,Audio,Deepfake,Deepfake,0.829,MobileNetV3,2025-04-01,Face Swap,DFDC-style demo
+DM00623,Image,Real,Real,0.706,EfficientNet,2025-03-24,None,DFDC-style demo
+DM00624,Image,Deepfake,Deepfake,0.907,MobileNetV3,2025-05-14,Face Reenactment,DFDC-style demo
+DM00625,Video,Deepfake,Deepfake,0.878,MobileNetV3,2025-06-14,GAN Generated,FaceForensics++-style demo
+DM00626,Image,Deepfake,Deepfake,0.999,ResNet50,2025-08-23,Voice Cloning,Synthetic demo
+DM00627,Video,Deepfake,Deepfake,0.963,MobileNetV3,2025-08-03,Face Reenactment,DFDC-style demo
+DM00628,Video,Deepfake,Deepfake,0.918,Xception,2025-04-11,GAN Generated,FaceForensics++-style demo
+DM00629,Image,Real,Real,0.843,Xception,2025-04-10,None,DFDC-style demo
+DM00630,Video,Deepfake,Deepfake,0.945,MobileNetV3,2025-10-06,Face Reenactment,DFDC-style demo
+DM00631,Video,Real,Deepfake,0.579,ResNet50,2025-02-27,None,DFDC-style demo
+DM00632,Image,Deepfake,Deepfake,0.925,Xception,2025-09-05,Face Swap,FaceForensics++-style demo
+DM00633,Video,Real,Real,0.999,Xception,2025-11-05,None,FaceForensics++-style demo
+DM00634,Image,Real,Real,0.995,Xception,2025-05-07,None,Synthetic demo
+DM00635,Video,Real,Real,0.817,ResNet50,2025-12-28,None,FaceForensics++-style demo
+DM00636,Video,Deepfake,Deepfake,0.721,Xception,2025-08-10,Face Swap,FaceForensics++-style demo
+DM00637,Video,Real,Real,0.939,ResNet50,2025-01-15,None,DFDC-style demo
+DM00638,Video,Deepfake,Deepfake,0.675,MobileNetV3,2025-01-18,GAN Generated,FaceForensics++-style demo
+DM00639,Video,Deepfake,Deepfake,0.893,ResNet50,2025-02-25,Face Swap,Synthetic demo
+DM00640,Image,Deepfake,Real,0.645,EfficientNet,2025-10-04,Face Swap,Synthetic demo
+DM00641,Image,Deepfake,Real,0.575,MobileNetV3,2025-10-20,Face Reenactment,DFDC-style demo
+DM00642,Image,Deepfake,Deepfake,0.884,ResNet50,2025-06-07,Face Swap,Synthetic demo
+DM00643,Image,Real,Real,0.795,MobileNetV3,2025-03-19,None,Synthetic demo
+DM00644,Video,Deepfake,Real,0.645,ResNet50,2025-06-23,GAN Generated,Synthetic demo
+DM00645,Video,Deepfake,Deepfake,0.895,MobileNetV3,2025-10-21,Face Reenactment,FaceForensics++-style demo
+DM00646,Video,Real,Real,0.9,Xception,2025-09-19,None,FaceForensics++-style demo
+DM00647,Video,Real,Real,0.861,Xception,2025-08-19,None,FaceForensics++-style demo
+DM00648,Video,Real,Deepfake,0.697,EfficientNet,2025-04-06,None,DFDC-style demo
+DM00649,Video,Real,Real,0.921,MobileNetV3,2025-06-05,None,Synthetic demo
+DM00650,Image,Deepfake,Deepfake,0.815,Xception,2025-05-16,Face Reenactment,Synthetic demo
+DM00651,Image,Deepfake,Deepfake,0.995,ResNet50,2025-08-14,Voice Cloning,DFDC-style demo
+DM00652,Video,Deepfake,Deepfake,0.781,Xception,2025-06-02,Voice Cloning,DFDC-style demo
+DM00653,Audio,Deepfake,Deepfake,0.771,ResNet50,2025-08-15,Voice Cloning,Synthetic demo
+DM00654,Video,Real,Real,0.92,ResNet50,2025-04-29,None,DFDC-style demo
+DM00655,Image,Deepfake,Deepfake,0.868,ResNet50,2025-06-01,GAN Generated,DFDC-style demo
+DM00656,Video,Real,Real,0.906,Xception,2025-06-15,None,FaceForensics++-style demo
+DM00657,Image,Deepfake,Deepfake,0.85,ResNet50,2025-11-17,Voice Cloning,FaceForensics++-style demo
+DM00658,Video,Real,Real,0.786,ResNet50,2025-06-07,None,DFDC-style demo
+DM00659,Image,Deepfake,Deepfake,0.811,ResNet50,2025-08-18,Face Reenactment,FaceForensics++-style demo
+DM00660,Video,Deepfake,Real,0.5,ResNet50,2025-04-30,Face Swap,FaceForensics++-style demo
+DM00661,Video,Deepfake,Deepfake,0.787,EfficientNet,2025-06-21,GAN Generated,Synthetic demo
+DM00662,Image,Real,Real,0.936,ResNet50,2025-11-11,None,FaceForensics++-style demo
+DM00663,Audio,Deepfake,Deepfake,0.733,Xception,2025-08-21,GAN Generated,Synthetic demo
+DM00664,Video,Real,Real,0.919,Xception,2025-04-14,None,Synthetic demo
+DM00665,Video,Deepfake,Deepfake,0.935,EfficientNet,2025-10-21,Face Reenactment,FaceForensics++-style demo
+DM00666,Video,Deepfake,Deepfake,0.766,Xception,2025-09-04,Voice Cloning,FaceForensics++-style demo
+DM00667,Video,Deepfake,Deepfake,0.675,EfficientNet,2025-08-15,Face Swap,Synthetic demo
+DM00668,Video,Real,Deepfake,0.607,Xception,2025-03-17,None,DFDC-style demo
+DM00669,Video,Deepfake,Deepfake,0.823,Xception,2025-06-20,Face Swap,Synthetic demo
+DM00670,Video,Deepfake,Real,0.534,EfficientNet,2025-10-31,Voice Cloning,Synthetic demo
+DM00671,Image,Real,Real,0.89,ResNet50,2025-02-21,None,Synthetic demo
+DM00672,Video,Deepfake,Deepfake,0.9,MobileNetV3,2025-05-27,Face Swap,FaceForensics++-style demo
+DM00673,Image,Deepfake,Deepfake,0.818,Xception,2025-07-13,Face Swap,DFDC-style demo
+DM00674,Video,Deepfake,Deepfake,0.956,MobileNetV3,2025-10-27,GAN Generated,Synthetic demo
+DM00675,Video,Real,Real,0.834,MobileNetV3,2025-12-03,None,FaceForensics++-style demo
+DM00676,Video,Deepfake,Real,0.854,MobileNetV3,2025-04-10,Face Reenactment,Synthetic demo
+DM00677,Video,Real,Real,0.846,EfficientNet,2025-07-24,None,DFDC-style demo
+DM00678,Video,Deepfake,Deepfake,0.999,MobileNetV3,2025-07-06,Face Swap,DFDC-style demo
+DM00679,Image,Real,Real,0.947,EfficientNet,2025-05-12,None,DFDC-style demo
+DM00680,Video,Real,Real,0.869,MobileNetV3,2025-03-11,None,DFDC-style demo
+DM00681,Image,Real,Real,0.899,Xception,2025-05-03,None,Synthetic demo
+DM00682,Video,Deepfake,Deepfake,0.751,MobileNetV3,2025-02-18,GAN Generated,Synthetic demo
+DM00683,Video,Real,Real,0.757,Xception,2025-05-25,None,Synthetic demo
+DM00684,Video,Real,Real,0.82,EfficientNet,2025-03-10,None,FaceForensics++-style demo
+DM00685,Video,Real,Real,0.999,ResNet50,2025-12-15,None,FaceForensics++-style demo
+DM00686,Video,Real,Real,0.762,Xception,2025-12-20,None,FaceForensics++-style demo
+DM00687,Video,Real,Real,0.626,ResNet50,2025-06-10,None,DFDC-style demo
+DM00688,Video,Real,Deepfake,0.819,Xception,2025-11-18,None,Synthetic demo
+DM00689,Video,Deepfake,Deepfake,0.837,ResNet50,2025-09-02,Face Swap,DFDC-style demo
+DM00690,Video,Deepfake,Deepfake,0.71,ResNet50,2025-12-11,Face Reenactment,Synthetic demo
+DM00691,Video,Real,Real,0.836,EfficientNet,2025-07-16,None,FaceForensics++-style demo
+DM00692,Video,Deepfake,Real,0.608,Xception,2025-03-04,Voice Cloning,FaceForensics++-style demo
+DM00693,Video,Deepfake,Deepfake,0.718,ResNet50,2025-06-15,Voice Cloning,Synthetic demo
+DM00694,Video,Real,Real,0.895,Xception,2025-04-03,None,Synthetic demo
+DM00695,Video,Deepfake,Real,0.647,ResNet50,2025-03-07,GAN Generated,FaceForensics++-style demo
+DM00696,Video,Deepfake,Deepfake,0.93,Xception,2025-10-27,GAN Generated,Synthetic demo
+DM00697,Video,Real,Real,0.856,Xception,2025-10-27,None,Synthetic demo
+DM00698,Video,Deepfake,Deepfake,0.959,MobileNetV3,2025-03-30,GAN Generated,DFDC-style demo
+DM00699,Image,Deepfake,Deepfake,0.991,ResNet50,2025-07-19,Face Swap,DFDC-style demo
+DM00700,Audio,Real,Real,0.78,MobileNetV3,2025-06-27,None,Synthetic demo
+DM00701,Video,Deepfake,Deepfake,0.882,MobileNetV3,2025-08-28,Face Swap,DFDC-style demo
+DM00702,Video,Deepfake,Deepfake,0.835,MobileNetV3,2025-08-08,Voice Cloning,FaceForensics++-style demo
+DM00703,Video,Real,Real,0.723,Xception,2025-01-11,None,DFDC-style demo
+DM00704,Video,Deepfake,Deepfake,0.769,Xception,2025-04-11,Face Reenactment,FaceForensics++-style demo
+DM00705,Video,Deepfake,Deepfake,0.792,ResNet50,2025-08-14,Face Swap,FaceForensics++-style demo
+DM00706,Image,Deepfake,Deepfake,0.95,Xception,2025-03-10,Face Reenactment,DFDC-style demo
+DM00707,Image,Deepfake,Deepfake,0.907,ResNet50,2025-11-27,GAN Generated,FaceForensics++-style demo
+DM00708,Audio,Real,Real,0.929,ResNet50,2025-01-19,None,Synthetic demo
+DM00709,Video,Deepfake,Deepfake,0.828,EfficientNet,2025-08-11,GAN Generated,FaceForensics++-style demo
+DM00710,Video,Deepfake,Deepfake,0.771,EfficientNet,2025-07-10,Face Reenactment,FaceForensics++-style demo
+DM00711,Image,Deepfake,Deepfake,0.738,ResNet50,2025-08-12,Voice Cloning,DFDC-style demo
+DM00712,Image,Deepfake,Real,0.86,MobileNetV3,2025-10-13,Face Reenactment,FaceForensics++-style demo
+DM00713,Video,Deepfake,Deepfake,0.857,Xception,2025-01-29,GAN Generated,Synthetic demo
+DM00714,Video,Deepfake,Deepfake,0.842,Xception,2025-01-20,Voice Cloning,FaceForensics++-style demo
+DM00715,Video,Deepfake,Deepfake,0.917,EfficientNet,2025-01-29,Face Reenactment,FaceForensics++-style demo
+DM00716,Video,Real,Real,0.919,EfficientNet,2025-07-16,None,DFDC-style demo
+DM00717,Video,Deepfake,Deepfake,0.878,Xception,2025-06-14,GAN Generated,FaceForensics++-style demo
+DM00718,Video,Deepfake,Deepfake,0.838,EfficientNet,2025-08-22,Face Swap,Synthetic demo
+DM00719,Video,Deepfake,Deepfake,0.599,EfficientNet,2025-12-18,Voice Cloning,DFDC-style demo
+DM00720,Video,Deepfake,Real,0.648,EfficientNet,2025-08-12,Face Reenactment,Synthetic demo
+DM00721,Video,Deepfake,Deepfake,0.816,MobileNetV3,2025-09-13,Voice Cloning,Synthetic demo
+DM00722,Video,Real,Real,0.742,MobileNetV3,2025-03-28,None,DFDC-style demo
+DM00723,Image,Deepfake,Deepfake,0.838,MobileNetV3,2025-12-06,GAN Generated,DFDC-style demo
+DM00724,Video,Deepfake,Deepfake,0.938,ResNet50,2025-11-06,Face Swap,DFDC-style demo
+DM00725,Image,Deepfake,Deepfake,0.916,Xception,2025-07-16,GAN Generated,FaceForensics++-style demo
+DM00726,Video,Real,Real,0.957,MobileNetV3,2025-09-13,None,FaceForensics++-style demo
+DM00727,Image,Real,Real,0.76,ResNet50,2025-04-04,None,Synthetic demo
+DM00728,Video,Real,Real,0.839,EfficientNet,2025-01-06,None,FaceForensics++-style demo
+DM00729,Video,Deepfake,Deepfake,0.755,MobileNetV3,2025-07-23,Voice Cloning,Synthetic demo
+DM00730,Image,Deepfake,Deepfake,0.845,Xception,2025-01-25,GAN Generated,Synthetic demo
+DM00731,Image,Deepfake,Deepfake,0.676,MobileNetV3,2025-10-13,GAN Generated,FaceForensics++-style demo
+DM00732,Video,Deepfake,Deepfake,0.999,ResNet50,2025-11-08,Face Reenactment,FaceForensics++-style demo
+DM00733,Video,Real,Real,0.896,MobileNetV3,2025-01-06,None,Synthetic demo
+DM00734,Video,Real,Deepfake,0.693,MobileNetV3,2025-01-12,None,FaceForensics++-style demo
+DM00735,Video,Deepfake,Deepfake,0.851,MobileNetV3,2025-10-26,GAN Generated,DFDC-style demo
+DM00736,Image,Deepfake,Real,0.552,EfficientNet,2025-10-04,Face Swap,DFDC-style demo
+DM00737,Video,Deepfake,Deepfake,0.65,MobileNetV3,2025-01-16,Voice Cloning,Synthetic demo
+DM00738,Video,Deepfake,Deepfake,0.857,EfficientNet,2025-05-10,Voice Cloning,DFDC-style demo
+DM00739,Audio,Real,Real,0.999,MobileNetV3,2025-11-26,None,FaceForensics++-style demo
+DM00740,Video,Real,Real,0.776,EfficientNet,2025-01-24,None,FaceForensics++-style demo
+DM00741,Video,Deepfake,Deepfake,0.661,EfficientNet,2025-07-14,Voice Cloning,DFDC-style demo
+DM00742,Video,Deepfake,Deepfake,0.949,ResNet50,2025-01-05,GAN Generated,DFDC-style demo
+DM00743,Image,Deepfake,Deepfake,0.847,EfficientNet,2025-07-09,Face Swap,Synthetic demo
+DM00744,Video,Real,Deepfake,0.688,MobileNetV3,2025-01-08,None,Synthetic demo
+DM00745,Video,Real,Real,0.741,ResNet50,2025-10-28,None,Synthetic demo
+DM00746,Video,Deepfake,Deepfake,0.95,Xception,2025-09-28,Face Swap,Synthetic demo
+DM00747,Video,Deepfake,Deepfake,0.92,Xception,2025-06-23,Voice Cloning,DFDC-style demo
+DM00748,Video,Real,Real,0.863,Xception,2025-01-07,None,DFDC-style demo
+DM00749,Image,Deepfake,Real,0.662,Xception,2025-06-15,Face Swap,Synthetic demo
+DM00750,Video,Deepfake,Deepfake,0.833,EfficientNet,2025-08-02,Voice Cloning,DFDC-style demo
+DM00751,Audio,Deepfake,Deepfake,0.686,Xception,2025-08-17,GAN Generated,Synthetic demo
+DM00752,Image,Real,Deepfake,0.593,MobileNetV3,2025-07-17,None,FaceForensics++-style demo
+DM00753,Video,Deepfake,Deepfake,0.976,EfficientNet,2025-06-07,GAN Generated,FaceForensics++-style demo
+DM00754,Video,Real,Real,0.999,ResNet50,2025-09-24,None,DFDC-style demo
+DM00755,Video,Deepfake,Deepfake,0.764,Xception,2025-03-21,Face Swap,FaceForensics++-style demo
+DM00756,Video,Deepfake,Deepfake,0.999,ResNet50,2025-02-23,Voice Cloning,FaceForensics++-style demo
+DM00757,Video,Real,Real,0.703,Xception,2025-10-05,None,FaceForensics++-style demo
+DM00758,Image,Real,Real,0.834,EfficientNet,2025-09-06,None,Synthetic demo
+DM00759,Video,Deepfake,Deepfake,0.788,ResNet50,2025-07-20,Face Swap,Synthetic demo
+DM00760,Video,Real,Real,0.894,EfficientNet,2025-11-16,None,Synthetic demo
+DM00761,Video,Real,Real,0.897,ResNet50,2025-12-09,None,DFDC-style demo
+DM00762,Video,Real,Real,0.765,ResNet50,2025-07-06,None,DFDC-style demo
+DM00763,Video,Deepfake,Deepfake,0.767,Xception,2025-03-10,GAN Generated,DFDC-style demo
+DM00764,Audio,Real,Real,0.683,Xception,2025-09-30,None,FaceForensics++-style demo
+DM00765,Video,Deepfake,Deepfake,0.775,MobileNetV3,2025-06-16,Voice Cloning,DFDC-style demo
+DM00766,Audio,Real,Real,0.972,Xception,2025-11-17,None,Synthetic demo
+DM00767,Video,Deepfake,Deepfake,0.634,EfficientNet,2025-01-08,GAN Generated,FaceForensics++-style demo
+DM00768,Video,Deepfake,Deepfake,0.714,ResNet50,2025-05-03,Face Swap,DFDC-style demo
+DM00769,Video,Deepfake,Deepfake,0.999,Xception,2025-06-01,GAN Generated,FaceForensics++-style demo
+DM00770,Video,Real,Real,0.641,Xception,2025-11-23,None,DFDC-style demo
+DM00771,Image,Deepfake,Deepfake,0.705,MobileNetV3,2025-02-10,Face Reenactment,FaceForensics++-style demo
+DM00772,Image,Deepfake,Real,0.5,MobileNetV3,2025-11-19,Face Swap,FaceForensics++-style demo
+DM00773,Image,Deepfake,Deepfake,0.907,ResNet50,2025-03-07,Face Swap,DFDC-style demo
+DM00774,Video,Real,Deepfake,0.5,MobileNetV3,2025-07-14,None,Synthetic demo
+DM00775,Video,Real,Real,0.768,Xception,2025-03-21,None,Synthetic demo
+DM00776,Video,Deepfake,Deepfake,0.733,EfficientNet,2025-01-03,Face Swap,DFDC-style demo
+DM00777,Video,Real,Real,0.987,MobileNetV3,2025-05-31,None,Synthetic demo
+DM00778,Image,Deepfake,Deepfake,0.846,ResNet50,2025-02-14,Voice Cloning,FaceForensics++-style demo
+DM00779,Image,Real,Real,0.984,EfficientNet,2025-07-18,None,FaceForensics++-style demo
+DM00780,Image,Deepfake,Deepfake,0.718,MobileNetV3,2025-12-19,Voice Cloning,Synthetic demo
+DM00781,Image,Real,Real,0.841,MobileNetV3,2025-07-21,None,Synthetic demo
+DM00782,Video,Deepfake,Deepfake,0.878,EfficientNet,2025-09-01,Face Swap,DFDC-style demo
+DM00783,Video,Real,Deepfake,0.5,EfficientNet,2025-02-22,None,FaceForensics++-style demo
+DM00784,Video,Real,Real,0.87,ResNet50,2025-12-24,None,DFDC-style demo
+DM00785,Video,Deepfake,Deepfake,0.783,Xception,2025-09-04,Face Reenactment,Synthetic demo
+DM00786,Video,Deepfake,Real,0.578,MobileNetV3,2025-09-14,Face Reenactment,DFDC-style demo
+DM00787,Video,Deepfake,Deepfake,0.969,EfficientNet,2025-08-30,GAN Generated,FaceForensics++-style demo
+DM00788,Video,Deepfake,Deepfake,0.999,ResNet50,2025-11-16,Face Swap,FaceForensics++-style demo
+DM00789,Image,Real,Real,0.949,MobileNetV3,2025-08-04,None,DFDC-style demo
+DM00790,Image,Deepfake,Real,0.679,ResNet50,2025-07-17,Voice Cloning,Synthetic demo
+DM00791,Image,Deepfake,Deepfake,0.796,EfficientNet,2025-11-15,Voice Cloning,FaceForensics++-style demo
+DM00792,Video,Deepfake,Real,0.55,Xception,2025-03-20,Face Swap,DFDC-style demo
+DM00793,Image,Real,Deepfake,0.5,Xception,2025-05-26,None,FaceForensics++-style demo
+DM00794,Video,Deepfake,Deepfake,0.94,ResNet50,2025-11-09,Voice Cloning,DFDC-style demo
+DM00795,Video,Deepfake,Deepfake,0.921,MobileNetV3,2025-09-04,Face Swap,FaceForensics++-style demo
+DM00796,Video,Real,Real,0.869,EfficientNet,2025-04-14,None,DFDC-style demo
+DM00797,Image,Deepfake,Deepfake,0.754,MobileNetV3,2025-06-24,GAN Generated,DFDC-style demo
+DM00798,Video,Real,Real,0.836,EfficientNet,2025-04-10,None,Synthetic demo
+DM00799,Video,Real,Real,0.889,ResNet50,2025-12-24,None,DFDC-style demo
+DM00800,Video,Real,Real,0.89,Xception,2025-01-01,None,FaceForensics++-style demo

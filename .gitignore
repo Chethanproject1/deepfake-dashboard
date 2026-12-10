@@ -1,0 +1,4 @@
+.venv/
+venv_dash/
+__pycache__/
+*.pyc
